@@ -584,4 +584,122 @@ export const growthGuides = [
       },
     ],
   },
+  {
+    slug: "noches-tropicales-y-torridas",
+    title:
+      "Noches tropicales y tórridas: qué son y cómo usarlas para elegir dónde dormir fresco",
+    seoTitle: "Noche tropical y noche tórrida: qué son y cómo evitarlas",
+    description:
+      "Qué es una noche tropical (mínima de 20 °C o más) y una noche tórrida (25 °C o más), por qué se acumulan en ciudades y costa, y cómo usar la mínima para planificar una escapada de verano.",
+    eyebrow: "Guía para entender el calor nocturno",
+    readingMinutes: 7,
+    published: "2026-12-17",
+    updated: "2026-12-17",
+    introduction: [
+      "Cuando las noticias hablan de «noches tropicales» o «noches tórridas» no están usando un adjetivo, sino un umbral concreto. AEMET llama noche tropical a aquella en la que la temperatura mínima es igual o superior a 20 °C, y noche tórrida a la que no baja de 25 °C.",
+      "Esos dos números son la mejor brújula para quien busca descansar en verano. Esta guía explica qué miden, por qué se concentran en unos sitios y no en otros y cómo convertirlos en una decisión práctica al elegir destino o alojamiento.",
+    ],
+    sections: [
+      {
+        heading: "Las definiciones, en una línea",
+        paragraphs: [
+          "Noche tropical: la temperatura mínima del día no baja de 20 °C. Noche tórrida, también llamada ecuatorial en algunos textos: la mínima no baja de 25 °C. Ambas se miden en estaciones meteorológicas, a la sombra y a metro y medio del suelo, no en el interior de una vivienda.",
+          "La mínima suele registrarse poco antes del amanecer. Por eso una noche puede ser tropical aunque a medianoche ya se note algo de alivio: lo que cuenta es que el aire no llegó a bajar del umbral en ningún momento.",
+        ],
+        bullets: [
+          "Noche tropical: mínima igual o superior a 20 °C",
+          "Noche tórrida: mínima igual o superior a 25 °C",
+          "Se miden en la estación, no dentro de casa",
+        ],
+      },
+      {
+        heading: "Por qué importan más que la máxima para dormir",
+        paragraphs: [
+          "Durante el día buscamos sombra, agua o un interior climatizado. De noche el cuerpo necesita perder calor para conciliar y mantener el sueño, y si el aire exterior no baja de 20 °C, una casa que ha acumulado calor durante la tarde tampoco se enfría al abrir las ventanas.",
+          "Las autoridades sanitarias insisten en que varias noches seguidas sin alivio aumentan el riesgo para personas mayores, bebés y personas con enfermedades crónicas. Por eso, si el objetivo de una escapada es descansar, la mínima prevista es la cifra que conviene mirar primero.",
+        ],
+      },
+      {
+        heading: "Dónde se concentran: costa, ciudad y valles",
+        paragraphs: [
+          "En la costa mediterránea, el mar caliente de finales de verano y la humedad frenan el enfriamiento nocturno: las noches tropicales son frecuentes aunque las máximas no sean extremas. En las grandes ciudades se suma la isla de calor urbana, porque el asfalto y los edificios devuelven de noche el calor que han almacenado de día.",
+          "En el interior peninsular, los días pueden ser muy calurosos pero el aire seco y la altitud permiten que la temperatura caiga con fuerza tras el atardecer. Los valles cerrados y los centros históricos densos son la excepción: retienen más calor que una ladera ventilada a la misma altitud.",
+        ],
+        bullets: [
+          "Costa: mar cálido y humedad mantienen la mínima alta",
+          "Ciudad: el asfalto y los edificios liberan calor de noche",
+          "Montaña e interior seco: más contraste entre día y noche",
+        ],
+      },
+      {
+        heading: "Cómo usar el umbral para elegir destino",
+        paragraphs: [
+          "Al comparar candidatos, abre la predicción horaria de AEMET de cada municipio para tus fechas y fíjate en la mínima y en la hora en que la temperatura baja de 20 °C. Un destino donde se baja de 20 °C antes de medianoche ofrece varias horas útiles de ventilación; otro que roza los 22 °C al amanecer, no.",
+          "En las fichas de FrescoCerca la referencia climática sirve para descubrir candidatos con noches templadas; la previsión concreta es la que decide. Si todos tus candidatos tienen noches tropicales esa semana, prioriza el alojamiento: orientación, ventilación cruzada y una climatización que llegue al dormitorio.",
+        ],
+      },
+      {
+        heading: "Si no puedes escapar: noches tropicales en casa",
+        paragraphs: [
+          "Cierra persianas y toldos en las fachadas con sol desde media mañana y ventila solo cuando el aire de fuera esté más fresco que el de dentro, normalmente de madrugada. Un ventilador mueve el aire y ayuda a evaporar el sudor; con temperaturas muy altas no sustituye a otras medidas de enfriamiento.",
+          "Duerme en la estancia más baja y sombreada de la casa, con ropa de cama ligera, bebe agua aunque no tengas sed y vigila a las personas vulnerables. Ante síntomas como confusión, mareo intenso o temperatura corporal alta, llama al 112.",
+        ],
+      },
+    ],
+    takeaways: [
+      "Noche tropical: mínima de 20 °C o más; tórrida: 25 °C o más.",
+      "La mínima suele llegar al amanecer; mira la curva horaria completa.",
+      "Costa y ciudad acumulan más noches tropicales que la montaña.",
+      "Compara la hora a la que cada destino baja de 20 °C.",
+      "Si todos los candidatos empatan, decide por el alojamiento.",
+    ],
+    faqs: [
+      {
+        question: "¿Qué es una noche tropical según AEMET?",
+        answer:
+          "Una noche en la que la temperatura mínima es igual o superior a 20 °C. Si la mínima no baja de 25 °C se habla de noche tórrida.",
+      },
+      {
+        question: "¿Una noche tropical es lo mismo que una ola de calor?",
+        answer:
+          "No. La noche tropical describe una sola noche con una mínima alta. Una ola de calor es un episodio de varios días con temperaturas excepcionalmente altas en una zona amplia, según los criterios de AEMET. Durante una ola de calor suelen encadenarse noches tropicales, pero también hay noches tropicales fuera de ellas, sobre todo en la costa.",
+      },
+      {
+        question: "¿Dónde hay menos noches tropicales en España?",
+        answer:
+          "En general, en zonas de montaña, en el norte peninsular y en el interior con aire seco, donde la temperatura cae con fuerza tras el atardecer. Aun así, depende del episodio concreto: consulta siempre la previsión de tus fechas.",
+      },
+      {
+        question: "¿Dentro de casa también cuenta como noche tropical?",
+        answer:
+          "No. El término se refiere a la temperatura del aire medida en la estación meteorológica. Dentro de una vivienda la temperatura puede ser bastante más alta si ha acumulado calor durante el día.",
+      },
+    ],
+    sources: [
+      {
+        title: "AEMET Blog — Noches muy cálidas en las ciudades mediterráneas",
+        url: "https://aemetblog.es/2020/07/03/noches-muy-calidas-en-las-ciudades-mediterraneas/",
+        supports:
+          "Umbrales de noche tropical y tórrida y efecto del mar y la ciudad sobre las mínimas.",
+      },
+      {
+        title: "AEMET — Predicción por horas para municipios",
+        url: "https://www.aemet.es/es/zona_portada_destacada/predicion_municipios_horas",
+        supports:
+          "Consulta de la mínima prevista y de la evolución horaria de cada destino.",
+      },
+      {
+        title: "Ministerio de Sanidad — Calor extremo",
+        url: "https://www.sanidad.gob.es/areas/sanidadAmbiental/riesgosAmbientales/calorExtremo/home.htm",
+        supports:
+          "Riesgos del calor para la salud, población vulnerable y medidas preventivas.",
+      },
+      {
+        title: "IDAE — Recomendaciones de ahorro energético en hogares",
+        url: "https://www.idae.es/ahorra-energia/recomendaciones-para-el-ahorro-energetico-en-hogares",
+        supports:
+          "Protección solar, persianas y ventilación nocturna para limitar el calor interior.",
+      },
+    ],
+  },
 ] satisfies GrowthGuide[];
