@@ -13,7 +13,8 @@ const SITE_URL = "https://frescocerca.es";
 process.env.NEXT_PUBLIC_SITE_URL = SITE_URL;
 
 function assertCanonical(html, pathname) {
-  const escapedUrl = `${SITE_URL}${pathname}`.replace(
+  // Next publica la canónica de la portada sin barra final.
+  const escapedUrl = `${SITE_URL}${pathname === "/" ? "" : pathname}`.replace(
     /[.*+?^${}()|[\]\\]/g,
     "\\$&",
   );
